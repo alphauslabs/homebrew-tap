@@ -5,11 +5,11 @@
 class Tucp < Formula
   desc "The official command line interface for Alphaus TrueUnblended Control Plane service."
   homepage "https://github.com/alphauslabs/tucp"
-  version "0.8.10"
+  version "0.8.11"
 
   on_macos do
-    url "https://github.com/alphauslabs/tucp/releases/download/v0.8.10/tucp_0.8.10_darwin_amd64.tar.gz"
-    sha256 "dcd3020367f8f8bd7cb531e2c82b62cd2e87b65069d85263d7fe08c269632b78"
+    url "https://github.com/alphauslabs/tucp/releases/download/v0.8.11/tucp_0.8.11_darwin_amd64.tar.gz"
+    sha256 "01751041a33195b5b226ec315178455fd4a2416419ad0c96502640ee977d6fad"
 
     define_method(:install) do
       bin.install "tucp"
@@ -28,8 +28,8 @@ class Tucp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alphauslabs/tucp/releases/download/v0.8.10/tucp_0.8.10_linux_amd64.tar.gz"
-      sha256 "6f4a6a93f8d0a45ce5dde9b7b4eafbe7be739cce689e5a1dbe3a6f25fe55a9df"
+      url "https://github.com/alphauslabs/tucp/releases/download/v0.8.11/tucp_0.8.11_linux_amd64.tar.gz"
+      sha256 "c6ce6b82b5ad7c9211701a9640d19ed2f3570a351f1e1dc5fc643d7904e9e5bb"
       define_method(:install) do
         bin.install "tucp"
       end
